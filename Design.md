@@ -7,6 +7,8 @@ Main features
 - Songbook(s)
 - Setlist(s)
 - Visual metronome
+- Android
+- Desktop
 
 Nice to have
 ------------
@@ -22,6 +24,7 @@ Nice to have
 - OSC?
 - Printing
 - Scanning (Photo)
+- iOS
 
 Constraints
 -----------
