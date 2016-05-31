@@ -14,6 +14,7 @@ List of songs with attached metadata.
 
 Metadata
 --------
+- Name
 - Artist
 - Duration
 - Tempo
