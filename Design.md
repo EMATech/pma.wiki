@@ -16,6 +16,7 @@ Nice to have
     - Per setlists
     - Full
 - In situ sharing / sync (Android Beam)
+- Master / slave performance modes (WiFi direct or Bluetooth?)
 - MIDI triggering (I/O)
 - MIDI clock syncing (I)
 - OSC?
