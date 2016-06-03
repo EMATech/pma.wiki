@@ -1,4 +1,5 @@
 Welcome to the pma wiki!
 
-[Design](Design)
-----------------
+1. [Design](Design)
+
+1. [Technologies](Technologies)
