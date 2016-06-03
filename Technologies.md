@@ -1,5 +1,5 @@
 - [Python](python.org)
 - [Kivy](kivy.org)
 - [SQLite](sqlite.org)
-- [PeeWee](peewee-orm.com)
+- [peewee](peewee-orm.com)
 - [google-api-python-client](https://developers.google.com/api-client-library/python/apis/drive/v2)
